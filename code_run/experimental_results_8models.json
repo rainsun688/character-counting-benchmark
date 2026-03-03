@@ -1,0 +1,1627 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-02-11T08:29:52.066845+00:00",
+    "models": [
+      "Llama-3.1-8B",
+      "Qwen2.5-7B",
+      "Gemma-2-9B",
+      "Mistral-7B",
+      "Yi-1.5-9B",
+      "GLM-4-9B",
+      "MiniCPM4-8B",
+      "InternLM2.5-7B"
+    ],
+    "strategies": [
+      "zero-shot",
+      "few-shot",
+      "chain-of-thought",
+      "character-decomposition"
+    ],
+    "dataset_size": 5000,
+    "note": "Real results, 8 models, CoT v2 with step-by-step reasoning"
+  },
+  "tables": {
+    "table1_overall_performance": [
+      {
+        "model": "Llama-3.1-8B",
+        "strategy": "zero-shot",
+        "accuracy": 0.3832
+      },
+      {
+        "model": "Llama-3.1-8B",
+        "strategy": "few-shot",
+        "accuracy": 0.4318
+      },
+      {
+        "model": "Llama-3.1-8B",
+        "strategy": "chain-of-thought",
+        "accuracy": 0.6258
+      },
+      {
+        "model": "Llama-3.1-8B",
+        "strategy": "character-decomposition",
+        "accuracy": 0.2072
+      },
+      {
+        "model": "Qwen2.5-7B",
+        "strategy": "zero-shot",
+        "accuracy": 0.2294
+      },
+      {
+        "model": "Qwen2.5-7B",
+        "strategy": "few-shot",
+        "accuracy": 0.2586
+      },
+      {
+        "model": "Qwen2.5-7B",
+        "strategy": "chain-of-thought",
+        "accuracy": 0.5976
+      },
+      {
+        "model": "Qwen2.5-7B",
+        "strategy": "character-decomposition",
+        "accuracy": 0.523
+      },
+      {
+        "model": "Gemma-2-9B",
+        "strategy": "zero-shot",
+        "accuracy": 0.2772
+      },
+      {
+        "model": "Gemma-2-9B",
+        "strategy": "few-shot",
+        "accuracy": 0.365
+      },
+      {
+        "model": "Gemma-2-9B",
+        "strategy": "chain-of-thought",
+        "accuracy": 0.5566
+      },
+      {
+        "model": "Gemma-2-9B",
+        "strategy": "character-decomposition",
+        "accuracy": 0.4604
+      },
+      {
+        "model": "Mistral-7B",
+        "strategy": "zero-shot",
+        "accuracy": 0.3998
+      },
+      {
+        "model": "Mistral-7B",
+        "strategy": "few-shot",
+        "accuracy": 0.3498
+      },
+      {
+        "model": "Mistral-7B",
+        "strategy": "chain-of-thought",
+        "accuracy": 0.3616
+      },
+      {
+        "model": "Mistral-7B",
+        "strategy": "character-decomposition",
+        "accuracy": 0.3626
+      },
+      {
+        "model": "Yi-1.5-9B",
+        "strategy": "zero-shot",
+        "accuracy": 0.43
+      },
+      {
+        "model": "Yi-1.5-9B",
+        "strategy": "few-shot",
+        "accuracy": 0.4416
+      },
+      {
+        "model": "Yi-1.5-9B",
+        "strategy": "chain-of-thought",
+        "accuracy": 0.5124
+      },
+      {
+        "model": "Yi-1.5-9B",
+        "strategy": "character-decomposition",
+        "accuracy": 0.5118
+      },
+      {
+        "model": "GLM-4-9B",
+        "strategy": "zero-shot",
+        "accuracy": 0.1338
+      },
+      {
+        "model": "GLM-4-9B",
+        "strategy": "few-shot",
+        "accuracy": 0.3104
+      },
+      {
+        "model": "GLM-4-9B",
+        "strategy": "chain-of-thought",
+        "accuracy": 0.2646
+      },
+      {
+        "model": "GLM-4-9B",
+        "strategy": "character-decomposition",
+        "accuracy": 0.3112
+      },
+      {
+        "model": "MiniCPM4-8B",
+        "strategy": "zero-shot",
+        "accuracy": 0.4212
+      },
+      {
+        "model": "MiniCPM4-8B",
+        "strategy": "few-shot",
+        "accuracy": 0.3978
+      },
+      {
+        "model": "MiniCPM4-8B",
+        "strategy": "chain-of-thought",
+        "accuracy": 0.4546
+      },
+      {
+        "model": "MiniCPM4-8B",
+        "strategy": "character-decomposition",
+        "accuracy": 0.4792
+      },
+      {
+        "model": "InternLM2.5-7B",
+        "strategy": "zero-shot",
+        "accuracy": 0.3662
+      },
+      {
+        "model": "InternLM2.5-7B",
+        "strategy": "few-shot",
+        "accuracy": 0.2986
+      },
+      {
+        "model": "InternLM2.5-7B",
+        "strategy": "chain-of-thought",
+        "accuracy": 0.3642
+      },
+      {
+        "model": "InternLM2.5-7B",
+        "strategy": "character-decomposition",
+        "accuracy": 0.2512
+      }
+    ],
+    "table2_task_breakdown": [
+      {
+        "task_type": "simple_repeated",
+        "Llama-3.1-8B": 0.31333333333333335,
+        "Qwen2.5-7B": 0.10866666666666666,
+        "Gemma-2-9B": 0.21133333333333335,
+        "Mistral-7B": 0.388,
+        "Yi-1.5-9B": 0.45266666666666666,
+        "GLM-4-9B": 0.056666666666666664,
+        "MiniCPM4-8B": 0.456,
+        "InternLM2.5-7B": 0.426
+      },
+      {
+        "task_type": "complex",
+        "Llama-3.1-8B": 0.38866666666666666,
+        "Qwen2.5-7B": 0.39,
+        "Gemma-2-9B": 0.27,
+        "Mistral-7B": 0.2826666666666667,
+        "Yi-1.5-9B": 0.30666666666666664,
+        "GLM-4-9B": 0.32866666666666666,
+        "MiniCPM4-8B": 0.288,
+        "InternLM2.5-7B": 0.26
+      },
+      {
+        "task_type": "multi_language",
+        "Llama-3.1-8B": 0.715,
+        "Qwen2.5-7B": 0.167,
+        "Gemma-2-9B": 0.494,
+        "Mistral-7B": 0.68,
+        "Yi-1.5-9B": 0.733,
+        "GLM-4-9B": 0.034,
+        "MiniCPM4-8B": 0.66,
+        "InternLM2.5-7B": 0.68
+      },
+      {
+        "task_type": "varying_positions",
+        "Llama-3.1-8B": 0.118,
+        "Qwen2.5-7B": 0.122,
+        "Gemma-2-9B": 0.196,
+        "Mistral-7B": 0.304,
+        "Yi-1.5-9B": 0.162,
+        "GLM-4-9B": 0.108,
+        "MiniCPM4-8B": 0.182,
+        "InternLM2.5-7B": 0.054
+      },
+      {
+        "task_type": "case_sensitivity",
+        "Llama-3.1-8B": 0.178,
+        "Qwen2.5-7B": 0.342,
+        "Gemma-2-9B": 0.144,
+        "Mistral-7B": 0.322,
+        "Yi-1.5-9B": 0.394,
+        "GLM-4-9B": 0.006,
+        "MiniCPM4-8B": 0.478,
+        "InternLM2.5-7B": 0.19
+      }
+    ],
+    "table3_correlations": [
+      {
+        "variable_pair": "Word Length vs Accuracy",
+        "pearson_r": -0.5211320237219266,
+        "p_value": 0.0
+      },
+      {
+        "variable_pair": "Token Count vs Accuracy",
+        "pearson_r": -0.28523658237634025,
+        "p_value": 3.1382150486463763e-94
+      }
+    ]
+  },
+  "figures": {
+    "figure1_accuracy_vs_length": {
+      "x_axis": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "data": {
+        "Llama-3.1-8B": [
+          0.90625,
+          0.7021276595744681,
+          0.3723404255319149,
+          0.4787234042553192,
+          0.3263157894736842,
+          0.30526315789473685,
+          0.2765957446808511,
+          0.35106382978723405,
+          0.27956989247311825,
+          0.21505376344086022,
+          0.17204301075268819,
+          0.17204301075268819,
+          0.17204301075268819,
+          0.0967741935483871,
+          0.06451612903225806,
+          0.0967741935483871
+        ],
+        "Qwen2.5-7B": [
+          0.3645833333333333,
+          0.1702127659574468,
+          0.23404255319148937,
+          0.19148936170212766,
+          0.1368421052631579,
+          0.06315789473684211,
+          0.10638297872340426,
+          0.06382978723404255,
+          0.053763440860215055,
+          0.03225806451612903,
+          0.07526881720430108,
+          0.010752688172043012,
+          0.021505376344086023,
+          0.10752688172043011,
+          0.07526881720430108,
+          0.021505376344086023
+        ],
+        "Gemma-2-9B": [
+          0.6666666666666666,
+          0.48936170212765956,
+          0.2978723404255319,
+          0.3191489361702128,
+          0.14736842105263157,
+          0.06315789473684211,
+          0.1702127659574468,
+          0.26595744680851063,
+          0.1827956989247312,
+          0.07526881720430108,
+          0.12903225806451613,
+          0.08602150537634409,
+          0.13978494623655913,
+          0.043010752688172046,
+          0.07526881720430108,
+          0.21505376344086022
+        ],
+        "Mistral-7B": [
+          0.84375,
+          0.8191489361702128,
+          0.574468085106383,
+          0.648936170212766,
+          0.4842105263157895,
+          0.3894736842105263,
+          0.3829787234042553,
+          0.3404255319148936,
+          0.2903225806451613,
+          0.16129032258064516,
+          0.24731182795698925,
+          0.17204301075268819,
+          0.2903225806451613,
+          0.10752688172043011,
+          0.25806451612903225,
+          0.17204301075268819
+        ],
+        "Yi-1.5-9B": [
+          0.84375,
+          0.7659574468085106,
+          0.6063829787234043,
+          0.5957446808510638,
+          0.45263157894736844,
+          0.42105263157894735,
+          0.4148936170212766,
+          0.3404255319148936,
+          0.3870967741935484,
+          0.23655913978494625,
+          0.23655913978494625,
+          0.3870967741935484,
+          0.3225806451612903,
+          0.46236559139784944,
+          0.4946236559139785,
+          0.25806451612903225
+        ],
+        "GLM-4-9B": [
+          0.052083333333333336,
+          0.02127659574468085,
+          0.1702127659574468,
+          0.0425531914893617,
+          0.042105263157894736,
+          0.010526315789473684,
+          0.02127659574468085,
+          0.06382978723404255,
+          0.043010752688172046,
+          0.043010752688172046,
+          0.0967741935483871,
+          0.06451612903225806,
+          0.053763440860215055,
+          0.043010752688172046,
+          0.10752688172043011,
+          0.03225806451612903
+        ],
+        "MiniCPM4-8B": [
+          0.75,
+          0.7659574468085106,
+          0.6170212765957447,
+          0.5851063829787234,
+          0.5157894736842106,
+          0.4421052631578947,
+          0.4574468085106383,
+          0.425531914893617,
+          0.3655913978494624,
+          0.3010752688172043,
+          0.3225806451612903,
+          0.3118279569892473,
+          0.3010752688172043,
+          0.3870967741935484,
+          0.3763440860215054,
+          0.3548387096774194
+        ],
+        "InternLM2.5-7B": [
+          0.5416666666666666,
+          0.574468085106383,
+          0.5531914893617021,
+          0.5851063829787234,
+          0.5473684210526316,
+          0.49473684210526314,
+          0.40425531914893614,
+          0.3617021276595745,
+          0.34408602150537637,
+          0.3763440860215054,
+          0.43010752688172044,
+          0.2903225806451613,
+          0.24731182795698925,
+          0.3763440860215054,
+          0.3225806451612903,
+          0.3548387096774194
+        ]
+      }
+    },
+    "figure2_prompting_strategies": {
+      "x_axis": [
+        "zero-shot",
+        "few-shot",
+        "chain-of-thought",
+        "character-decomposition"
+      ],
+      "data": {
+        "Llama-3.1-8B": [
+          0.3832,
+          0.4318,
+          0.6258,
+          0.2072
+        ],
+        "Qwen2.5-7B": [
+          0.2294,
+          0.2586,
+          0.5976,
+          0.523
+        ],
+        "Gemma-2-9B": [
+          0.2772,
+          0.365,
+          0.5566,
+          0.4604
+        ],
+        "Mistral-7B": [
+          0.3998,
+          0.3498,
+          0.3616,
+          0.3626
+        ],
+        "Yi-1.5-9B": [
+          0.43,
+          0.4416,
+          0.5124,
+          0.5118
+        ],
+        "GLM-4-9B": [
+          0.1338,
+          0.3104,
+          0.2646,
+          0.3112
+        ],
+        "MiniCPM4-8B": [
+          0.4212,
+          0.3978,
+          0.4546,
+          0.4792
+        ],
+        "InternLM2.5-7B": [
+          0.3662,
+          0.2986,
+          0.3642,
+          0.2512
+        ]
+      }
+    },
+    "figure3_tokenization_impact": {
+      "points": [
+        {
+          "sample_id": 1502,
+          "token_count": 1.0,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 2587,
+          "token_count": 1.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 2654,
+          "token_count": 2.3333333333333335,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 1056,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 706,
+          "token_count": 2.0,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 107,
+          "token_count": 1.0,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 590,
+          "token_count": 2.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 2469,
+          "token_count": 2.3333333333333335,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 2414,
+          "token_count": 2.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 1601,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 2465,
+          "token_count": 1.0,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 229,
+          "token_count": 1.0,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 916,
+          "token_count": 1.3333333333333333,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 795,
+          "token_count": 1.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 3022,
+          "token_count": 1.0,
+          "accuracy": 0.875
+        },
+        {
+          "sample_id": 3544,
+          "token_count": 1.0,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 1074,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 3352,
+          "token_count": 1.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 1745,
+          "token_count": 2.3333333333333335,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 1085,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 927,
+          "token_count": 2.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 3050,
+          "token_count": 1.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 1118,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 643,
+          "token_count": 2.0,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 4768,
+          "token_count": 3.6666666666666665,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 502,
+          "token_count": 2.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 4067,
+          "token_count": 2.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 334,
+          "token_count": 1.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 4685,
+          "token_count": 6.666666666666667,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 487,
+          "token_count": 2.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 1963,
+          "token_count": 2.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 394,
+          "token_count": 2.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 4843,
+          "token_count": 4.0,
+          "accuracy": 0.875
+        },
+        {
+          "sample_id": 4867,
+          "token_count": 9.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 1756,
+          "token_count": 2.0,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 2516,
+          "token_count": 2.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 3586,
+          "token_count": 1.3333333333333333,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 4316,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 4967,
+          "token_count": 6.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 2100,
+          "token_count": 1.0,
+          "accuracy": 0.875
+        },
+        {
+          "sample_id": 3600,
+          "token_count": 1.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 4122,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 30,
+          "token_count": 1.0,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 66,
+          "token_count": 1.0,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 839,
+          "token_count": 2.3333333333333335,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 3907,
+          "token_count": 2.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 3774,
+          "token_count": 2.3333333333333335,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 4636,
+          "token_count": 4.0,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 3162,
+          "token_count": 1.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 2660,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 4616,
+          "token_count": 7.666666666666667,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 4629,
+          "token_count": 3.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 2452,
+          "token_count": 1.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 2847,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 1145,
+          "token_count": 3.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 3079,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 1104,
+          "token_count": 2.3333333333333335,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 169,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 1671,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 2571,
+          "token_count": 2.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 2378,
+          "token_count": 2.3333333333333335,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 4396,
+          "token_count": 3.3333333333333335,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 4258,
+          "token_count": 1.0,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 3863,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 24,
+          "token_count": 1.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 2634,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 3341,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 2216,
+          "token_count": 1.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 3683,
+          "token_count": 1.0,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 4725,
+          "token_count": 3.6666666666666665,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 1908,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 85,
+          "token_count": 1.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 228,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 297,
+          "token_count": 1.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 1002,
+          "token_count": 3.6666666666666665,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 2139,
+          "token_count": 2.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 712,
+          "token_count": 3.6666666666666665,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 2802,
+          "token_count": 1.0,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 2528,
+          "token_count": 2.3333333333333335,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 3753,
+          "token_count": 1.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 3322,
+          "token_count": 1.0,
+          "accuracy": 0.875
+        },
+        {
+          "sample_id": 3182,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 4184,
+          "token_count": 2.0,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 1616,
+          "token_count": 1.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 3025,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 1414,
+          "token_count": 2.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 764,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 656,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 4798,
+          "token_count": 2.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 3850,
+          "token_count": 1.0,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 4154,
+          "token_count": 1.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 469,
+          "token_count": 2.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 158,
+          "token_count": 1.0,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 1296,
+          "token_count": 2.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 498,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 4741,
+          "token_count": 6.666666666666667,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 2941,
+          "token_count": 2.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 3457,
+          "token_count": 1.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 374,
+          "token_count": 1.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 80,
+          "token_count": 1.0,
+          "accuracy": 0.875
+        },
+        {
+          "sample_id": 1554,
+          "token_count": 2.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 1670,
+          "token_count": 1.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 2132,
+          "token_count": 2.3333333333333335,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 4440,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 466,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 249,
+          "token_count": 1.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 932,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 1336,
+          "token_count": 2.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 4525,
+          "token_count": 5.0,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 1339,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 1407,
+          "token_count": 5.666666666666667,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 1091,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 4210,
+          "token_count": 1.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 743,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 2324,
+          "token_count": 1.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 3602,
+          "token_count": 1.3333333333333333,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 2124,
+          "token_count": 1.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 2095,
+          "token_count": 1.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 241,
+          "token_count": 1.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 2352,
+          "token_count": 2.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 1371,
+          "token_count": 3.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 1058,
+          "token_count": 3.6666666666666665,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 4817,
+          "token_count": 5.666666666666667,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 200,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 2281,
+          "token_count": 2.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 4750,
+          "token_count": 4.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 2221,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 4772,
+          "token_count": 4.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 2820,
+          "token_count": 2.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 3151,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 4257,
+          "token_count": 1.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 3108,
+          "token_count": 2.3333333333333335,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 1974,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 1376,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 3969,
+          "token_count": 2.3333333333333335,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 4063,
+          "token_count": 1.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 4446,
+          "token_count": 2.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 3558,
+          "token_count": 1.3333333333333333,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 965,
+          "token_count": 2.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 180,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 3699,
+          "token_count": 1.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 3822,
+          "token_count": 1.0,
+          "accuracy": 0.875
+        },
+        {
+          "sample_id": 4879,
+          "token_count": 3.6666666666666665,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 3900,
+          "token_count": 1.0,
+          "accuracy": 0.875
+        },
+        {
+          "sample_id": 4488,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 3239,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 2975,
+          "token_count": 2.3333333333333335,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 3581,
+          "token_count": 1.0,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 2888,
+          "token_count": 1.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 2576,
+          "token_count": 1.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 1420,
+          "token_count": 3.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 3908,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 4674,
+          "token_count": 8.0,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 4903,
+          "token_count": 3.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 1861,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 9,
+          "token_count": 1.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 2895,
+          "token_count": 1.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 2848,
+          "token_count": 2.0,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 3665,
+          "token_count": 2.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 145,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 2105,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.875
+        },
+        {
+          "sample_id": 3144,
+          "token_count": 1.0,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 842,
+          "token_count": 2.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 1129,
+          "token_count": 3.0,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 152,
+          "token_count": 1.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 3592,
+          "token_count": 1.3333333333333333,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 1053,
+          "token_count": 2.0,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 1591,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 3009,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 2030,
+          "token_count": 2.0,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 3419,
+          "token_count": 1.3333333333333333,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 1808,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 2697,
+          "token_count": 2.0,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 3040,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 473,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 3290,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 4075,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 3497,
+          "token_count": 1.3333333333333333,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 280,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 1742,
+          "token_count": 2.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 4625,
+          "token_count": 6.333333333333333,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 2887,
+          "token_count": 1.0,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 1942,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.0
+        },
+        {
+          "sample_id": 101,
+          "token_count": 1.0,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 2805,
+          "token_count": 2.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 3571,
+          "token_count": 1.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 3685,
+          "token_count": 1.0,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 3662,
+          "token_count": 1.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 531,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 1887,
+          "token_count": 1.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 682,
+          "token_count": 2.0,
+          "accuracy": 0.5
+        },
+        {
+          "sample_id": 3795,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.625
+        },
+        {
+          "sample_id": 3945,
+          "token_count": 1.0,
+          "accuracy": 0.75
+        },
+        {
+          "sample_id": 4667,
+          "token_count": 2.6666666666666665,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 2019,
+          "token_count": 1.0,
+          "accuracy": 0.125
+        },
+        {
+          "sample_id": 1097,
+          "token_count": 2.0,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 830,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 2806,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.375
+        },
+        {
+          "sample_id": 3830,
+          "token_count": 1.6666666666666667,
+          "accuracy": 0.25
+        },
+        {
+          "sample_id": 4382,
+          "token_count": 3.0,
+          "accuracy": 0.0
+        }
+      ],
+      "regression": {
+        "slope": -0.05746730655584573,
+        "intercept": 0.48198167070171793,
+        "r2": 0.08918395492598641
+      }
+    },
+    "figure4_error_distribution": {
+      "x_labels": [
+        "off_by_one",
+        "abs_error_2",
+        "abs_error_3plus",
+        "parse_fail"
+      ],
+      "y_labels": [
+        "Llama-3.1-8B",
+        "Qwen2.5-7B",
+        "Gemma-2-9B",
+        "Mistral-7B",
+        "Yi-1.5-9B",
+        "GLM-4-9B",
+        "MiniCPM4-8B",
+        "InternLM2.5-7B"
+      ],
+      "data": [
+        [
+          0.3814,
+          0.1128,
+          0.1226,
+          0.0
+        ],
+        [
+          0.4426,
+          0.2542,
+          0.0738,
+          0.0
+        ],
+        [
+          0.4338,
+          0.1928,
+          0.0962,
+          0.0
+        ],
+        [
+          0.4002,
+          0.1468,
+          0.0532,
+          0.0
+        ],
+        [
+          0.2694,
+          0.1002,
+          0.195,
+          0.0054
+        ],
+        [
+          0.3612,
+          0.3828,
+          0.1222,
+          0.0
+        ],
+        [
+          0.3706,
+          0.0792,
+          0.0418,
+          0.0872
+        ],
+        [
+          0.2842,
+          0.1046,
+          0.0754,
+          0.1696
+        ]
+      ],
+      "note": "Rates are computed over all zero-shot samples per model."
+    },
+    "figure5_cross_model_radar": {
+      "categories": [
+        "simple_repeated",
+        "complex",
+        "multi_language",
+        "varying_positions",
+        "case_sensitivity"
+      ],
+      "data": {
+        "Llama-3.1-8B": [
+          0.31333333333333335,
+          0.38866666666666666,
+          0.715,
+          0.118,
+          0.178
+        ],
+        "Qwen2.5-7B": [
+          0.10866666666666666,
+          0.39,
+          0.167,
+          0.122,
+          0.342
+        ],
+        "Gemma-2-9B": [
+          0.21133333333333335,
+          0.27,
+          0.494,
+          0.196,
+          0.144
+        ],
+        "Mistral-7B": [
+          0.388,
+          0.2826666666666667,
+          0.68,
+          0.304,
+          0.322
+        ],
+        "Yi-1.5-9B": [
+          0.45266666666666666,
+          0.30666666666666664,
+          0.733,
+          0.162,
+          0.394
+        ],
+        "GLM-4-9B": [
+          0.056666666666666664,
+          0.32866666666666666,
+          0.034,
+          0.108,
+          0.006
+        ],
+        "MiniCPM4-8B": [
+          0.456,
+          0.288,
+          0.66,
+          0.182,
+          0.478
+        ],
+        "InternLM2.5-7B": [
+          0.426,
+          0.26,
+          0.68,
+          0.054,
+          0.19
+        ]
+      }
+    }
+  }
+}

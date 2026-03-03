@@ -1,0 +1,24 @@
+# Core evaluation
+transformers>=4.41
+accelerate>=1.0
+torch>=2.0
+tqdm>=4.60
+
+# Tokenizer / model compatibility
+sentencepiece>=0.2
+protobuf>=4.0
+safetensors>=0.4
+
+# MiniCPM4 loading backend
+modelscope>=1.20
+
+# Figures
+matplotlib>=3.8
+
+# Statistical analysis
+numpy>=1.24
+scipy>=1.10
+
+# Word frequency (dataset generation)
+wordfreq>=3.0
+jieba>=0.42

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.vscode/
+.idea/
+.cursor/
+.DS_Store
+Thumbs.db
+*.aux
+*.log
+*.out
+*.blg
+*.synctex.gz
+*.bak.*
