@@ -106,19 +106,6 @@ python -m pytest tests/ -v
 | Varying Positions | 500 | Count characters before/after a position |
 | Case Sensitivity | 500 | Case-aware counting in mixed-case words |
 
-## Citation
-
-If you use this benchmark, please cite:
-
-```bibtex
-@misc{zeng2026counting,
-  title={Counting Characters: A Comprehensive Benchmark for Evaluating Character-Level Understanding in Large Language Models},
-  author={Zeng, Yuyang and Yi, Yuqi},
-  year={2026},
-  url={https://github.com/rainsun688/character-counting-benchmark}
-}
-```
-
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
